@@ -1,0 +1,37 @@
+.impact-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 16px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.impact-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.impact-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.impact-text {
+  flex: 1;
+}
+
+.impact-text h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.8rem;
+}
+
+.impact-text p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #555;
+}

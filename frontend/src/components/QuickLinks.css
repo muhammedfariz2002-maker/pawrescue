@@ -1,0 +1,58 @@
+.quicklinks-section {
+  background-color: #333;
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.quicklinks-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.quicklinks-left,
+.quicklinks-right {
+  flex: 1;
+  min-width: 250px;
+  margin-bottom: 20px;
+}
+
+.quicklinks-left h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+  color: #ffcc70;
+}
+
+.quicklinks-right h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #ffcc70;
+}
+
+.quicklinks-right ul {
+  list-style: none;
+  padding: 0;
+}
+
+.quicklinks-right ul li {
+  margin: 6px 0;
+}
+
+.quicklinks-right ul li a {
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.quicklinks-right ul li a:hover {
+  color: #ffcc70;
+}
+
+.footer-note {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #bbb;
+}

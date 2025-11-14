@@ -1,0 +1,75 @@
+.about-section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  color: #333;
+}
+
+.about-title {
+  font-size: 2.2rem;
+  color: #ff7e5f;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-text {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 40px;
+}
+
+.mission-vision {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 40px 0;
+}
+
+.mv-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.mv-card:hover {
+  transform: translateY(-5px);
+}
+
+.mv-card h3 {
+  color: #ff7e5f;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.mv-card p {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.values-section {
+  margin-top: 50px;
+}
+
+.values-section h3 {
+  font-size: 1.6rem;
+  color: #ff7e5f;
+  margin-bottom: 20px;
+}
+
+.values-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.values-section li {
+  font-size: 1.05rem;
+  color: #444;
+  margin: 10px 0;
+}
