@@ -11,6 +11,7 @@ import TeamSection from './components/TeamSection';
 import TeamPage from './pages/TeamPage';
 import Login from './pages/LoginPage';
 import Signup from './pages/UserSignupPage';
+import ReportsPage from './pages/ReportsPage';
 
 function App() {
   return (
@@ -26,8 +27,7 @@ function App() {
         <Route path="/team" element={<TeamPage />} />
         <Route path="/login" element={<Login />}/>
         <Route path="/signup" element={<Signup />}/>
-
-
+        <Route path="/reports" element={<ReportsPage />}/>
 
       </Routes>
       {/* Footer can be added here later */}

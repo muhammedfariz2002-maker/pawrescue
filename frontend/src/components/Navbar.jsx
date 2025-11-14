@@ -5,20 +5,18 @@ import './Navbar.css';
 function Navbar() {
   const navigate = useNavigate();
 
-  const isLoggedIn = localStorage.getItem("auth") === "true";
+  // Check if user is logged in
+  const isLoggedIn = !!localStorage.getItem("access");
 
   const handleLogout = () => {
-    localStorage.removeItem("auth");
-    // optionally remove tokens too, if you store them:
     localStorage.removeItem("access");
     localStorage.removeItem("refresh");
-    navigate("/"); 
-    // force a reload so other components update immediately (optional):
-    // window.location.reload();
+    navigate("/");
   };
 
   return (
     <nav className="navbar">
+      {/* Left links */}
       <div className="nav-links">
         <Link to="/">Home</Link>
         <Link to="/about">About</Link>
@@ -26,9 +24,13 @@ function Navbar() {
         <Link to="/contact">Contact</Link>
         <Link to="/team">Team</Link>
 
-        {isLoggedIn && <Link to="/reports">Reports</Link>}
+        {/* Show Reports tab only when logged in */}
+        {isLoggedIn && (
+          <Link to="/reports">Reports</Link>
+        )}
       </div>
 
+      {/* Right side */}
       <div className="nav-auth">
         {!isLoggedIn ? (
           <>
